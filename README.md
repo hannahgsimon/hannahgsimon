@@ -1,11 +1,12 @@
 ## About Me
 - <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="20px"> Hello world! I'm Hannah (@hannahgsimon)
-- 📚 Enthusiastic Master of Computer Science student at Cleveland State University, graduating in May 2026
-- 🏢 Park Place Technologies Intern · NASA Jet Propulsion Laboratory Intern · 3× Cleveland Clinic Intern
-- 🌱 Passionate about continuous improvement, learning, growth, & pushing the boundaries of technology
+- 💻 Enthusiastic software engineer with an M.S. in Computer Science
+- 🔎 Currently seeking full-time software development opportunities
+- 🏢 Former intern at NASA (2×), Park Place Technologies, & Cleveland Clinic (3×)
+- 🌱 Passionate about continuous improvement, lifelong learning, growth, & pushing the boundaries of technology
 - 🚀 I enjoy solving complex problems and advancing technology through computational innovation
 - 💡 Interests include software engineering, mathematics, algorithm optimization, embedded systems, AI, machine learning, quantum computing, cryptography, & data mining
-- 🌎 Outside of my technical work I enjoy traveling, discovering new places, exploring national parks, and the occasional bungee-jumping adventure
+- 🌎 Outside of my technical work I enjoy traveling, discovering new places, exploring national parks, backpacking, and the occasional bungee-jumping adventure
 
 ### Connect With Me
 - 🤝 I'm always eager to expand my network, collaborate on new projects, or discuss innovative ideas. Please feel free to reach out!  
