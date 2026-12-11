@@ -1,7 +1,7 @@
 ## About Me
 - <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="20px"> Hello world! I'm Hannah (@hannahgsimon)
 - 💻 Enthusiastic software engineer with an M.S. in Computer Science
-- 🔎 Currently seeking a full-time software development role
+- 🔎 Currently seeking a full-time software engineering role
 - 🏢 Former intern at NASA (2×), Park Place Technologies, & Cleveland Clinic (3×)
 - 🌱 Passionate about continuous improvement, lifelong learning, growth, & pushing the boundaries of technology
 - 🚀 I enjoy solving complex problems and advancing technology through computational innovation
